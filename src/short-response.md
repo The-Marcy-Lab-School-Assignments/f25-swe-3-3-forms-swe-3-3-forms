@@ -8,6 +8,13 @@ What is accessibility and why does it matter? Name at least two ways that labels
 
 **Your Answer:**
 
+Definition: Accessibility is the design of a website in a way that makes it usable effectively by everyone, even by visually impaired users.
+
+1. With Labels, input elements like a checkbox or radio button can be announced by a screen reader, helping the visually impaired understand what they need to enter.
+
+2. Clicking the label also focuses on the input, making the clickable area much larger.
+
+
 ## Question 2: The `name` vs `id` Attribute
 
 `for`, `name` and `id` are attributes we put on form labels and inputs, but they serve different purposes. Explain what each attribute is used for.
