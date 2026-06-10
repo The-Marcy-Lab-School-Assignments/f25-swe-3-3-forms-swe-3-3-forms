@@ -11,11 +11,11 @@
 <body>
   <header>
     <h1>NYC Tech Summit 2026</h1>
-    <nav>
+    <div id="top">
       <p>March 15, 2026 |</p>
       <p>9:00 AM - 5:00 PM |</p>
       <p>Manhattan Conference Center</p>
-    </nav>
+    </div>
   </header>
 
   <main>
@@ -40,20 +40,20 @@
 
         <div>
           <label for="number-of-tickets">Number of Tickets</label>
-          <input type="number" id="number-of-tickets" name="numberOfTickets" min="1" required />
+          <input type="number" id="number-of-tickets" name="numberOfTickets" min="1" max="4" required />
         </div>
       </section>
 
       <fieldset>
         <legend>Lunch Preference</legend>
         <div>
-          <input type="radio" id="chick" name="lunch" value="chicken" required label for="chick">Chicken</label>
+          <input type="radio" id="chick" name="lunch" value="chicken" <label for="chick">Chicken</label>
         </div>
         <div>
-          <input type="radio" id="sea" name="lunch" value="fish" label for="sea">Fish</label>
+          <input type="radio" id="sea" name="lunch" value="fish" <label for="sea">Fish</label>
         </div>
         <div>
-          <input type="radio" id="vegan" name="lunch" value="vegetarian" label for="vegan">Vegetarian</label>
+          <input type="radio" id="vegan" name="lunch" value="vegetarian" <label for="vegan">Vegetarian</label>
         </div>
       </fieldset>
 
