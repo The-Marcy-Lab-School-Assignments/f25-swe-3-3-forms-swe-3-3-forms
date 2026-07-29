@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header>
+        <h1>NYC Tech Summit 2026</h1>
+        <p>March 15, 2026 | 9:00 AM - 5:00 PM | Manhattan Conference Center</p>
+    </header>
+
+    <main>
+        <section>
+            <form>
+                <h2>Event RSVP</h2>
+                <div class="grid-container">
+                    <div class="grid-item">
+                        <label for="first-name">First Name</label>
+                        <input type="text" id="first-name" name="firstName" required />
+                    </div>
+
+                    <div class="grid-item">
+                        <label for="last-name">Last Name</label>
+                        <input type="text" id="last-name" name="lastName" required />
+                    </div>
+
+                    <div class="grid-item">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required />
+                    </div>
+
+                    <div class="grid-item">
+                        <label for="ticket-number">Number of Tickets</label>
+                        <input type="number" id="ticket-number" name="ticketNumber" min="1" max="10" value="1"
+                            required />
+                    </div>
+                </div>
+
+                <fieldset>
+                    <legend>Lunch Preference</legend>
+                    <ul>
+                        <li>
+                            <input type="radio" id="chicken" name="lunch" value="chicken" />
+                            <label for="chicken">Chicken</label>
+                        </li>
+
+                        <li>
+                            <input type="radio" id="fish" name="lunch" value="fish" />
+                            <label for="fish">Fish</label>
+                        </li>
+
+                        <li>
+                            <input type="radio" id="vegetarian" name="lunch" value="vegetarian" />
+                            <label for="vegetarian">Vegetarian</label>
+                        </li>
+                    </ul>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Select Workshop Sessions (Check all that apply)</legend>
+                    <ul>
+                        <li>
+                            <input type="checkbox" id="session1" name="sessions" value="session1" />
+                            <label for="session1">Session 1</label>
+                        </li>
+
+                        <li>
+                            <input type="checkbox" id="session2" name="sessions" value="session2" />
+                            <label for="session2">Session 2</label>
+                        </li>
+
+                        <li>
+                            <input type="checkbox" id="session3" name="sessions" value="session3" />
+                            <label for="session3">Session 3</label>
+                        </li>
+
+                        <li>
+                            <input type="checkbox" id="session4" name="sessions" value="session4" />
+                            <label for="session4">Session 4</label>
+                        </li>
+
+                        <li>
+                            <input type="checkbox" id="session5" name="sessions" value="session5" />
+                            <label for="session5">Session 5</label>
+                        </li>
+                    </ul>
+                </fieldset>
+
+                <div>
+                    <label for="message">Special Requests or Notes</label>
+                    <textarea id="message" name="message"
+                        placeholder="Dietary restrictions, accessibility needs, questions, etc."></textarea>
+                </div>
+
+                <button type="submit">Complete RSVP</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Copyright &copy; 2026 NYC Tech Summit</p>
+    </footer>
+</body>
+
+</html>
