@@ -42,3 +42,4 @@ Form data is typically sent to a server (a computer that receives the data and d
 **Your Answer:**
 
 One example is a **social media app**: when a user logs in with their **email and password**, it is seen by the server as a key and an address. Your email is the **address** that tells the server which account to **lookfor**; once found, it tries to use the **key** or password to open it. If it's the right key, it’ll unlock, and the server give the user **access** to the account.  
+
