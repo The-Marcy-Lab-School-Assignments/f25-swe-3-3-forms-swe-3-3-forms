@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <title>NYC Tech Summit 2026</title>
+</head>
+
+<body>
+  <header>
+    <h1>NYC Tech Summit 2026</h1>
+    <div id="top">
+      <p>March 15, 2026 |</p>
+      <p>9:00 AM - 5:00 PM |</p>
+      <p>Manhattan Conference Center</p>
+    </div>
+  </header>
+
+  <main>
+    <h2>Event RSVP</h2>
+
+    <form>
+      <section class="grid">
+        <div>
+          <label for="first-name">First Name</label>
+          <input type="text" id="first-name" name="firstName" required />
+        </div>
+
+        <div>
+          <label for="last-name">Last Name</label>
+          <input type="text" id="last-name" name="lastName" required />
+        </div>
+
+        <div>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required />
+        </div>
+
+        <div>
+          <label for="number-of-tickets">Number of Tickets</label>
+          <input type="number" id="number-of-tickets" name="numberOfTickets" min="1" max="4" required />
+        </div>
+      </section>
+
+      <fieldset>
+        <legend>Lunch Preference</legend>
+        <div>
+          <input type="radio" id="chick" name="lunch" value="chicken" <label for="chick">Chicken</label>
+        </div>
+        <div>
+          <input type="radio" id="sea" name="lunch" value="fish" <label for="sea">Fish</label>
+        </div>
+        <div>
+          <input type="radio" id="vegan" name="lunch" value="vegetarian" <label for="vegan">Vegetarian</label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Select Workshop Sessions (Check all that apply) </legend>
+        <div class="pick">
+
+          <div>
+            <input type="checkbox" id="s1" name="sessions" value="1" label for="s1">Session 1</label>
+          </div>
+
+          <div>
+            <input type="checkbox" id="s2" name="sessions" value="2" label for="s2">Session 2</label>
+          </div>
+
+          <div>
+            <input type="checkbox" id="s3" name="sessions" value="3" label for="s3">Session 3</label>
+          </div>
+
+          <div>
+            <input type="checkbox" id="s4" name="sessions" value="4" label for="s4">Session 4</label>
+          </div>
+
+          <div>
+            <input type="checkbox" id="s5" name="sessions" value="5" label for="s5">Session 5</label>
+          </div>
+        </div>
+      </fieldset>
+
+      <div>
+        <label for="notes">Special Requests or Notes</label>
+        <textarea id="notes" name="notes" rows="5" cols="40"
+          placeholder="Dietary restrictions, accessibility needs, questions, etc.">
+        </textarea>
+      </div>
+
+      <button type="submit">Complete RSVP</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>Copyright © 2026 NYC Tech Summit</p>
+  </footer>
+</body>
+
+</html>
